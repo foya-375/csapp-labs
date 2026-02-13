@@ -1,0 +1,9 @@
+This is an x86-64 bomb for self-study students.
+
+foya(13-Feb 2026):
+ *answer.txt* contains all the answers for the bomblab.
+ *phase_6_solve.txt* contains my thoughts and handwrite C conversion of the assembly for solving phase_6.
+
+ Before finishing bomblab you should generate dissambley code using the following command:
+   objdump -d ./bomb --visualize-jumps=color | less -R
+ which will show you the assembly code with visualized jump hints.
